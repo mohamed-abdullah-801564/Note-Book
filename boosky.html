@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boosky App</title>
+    <link rel="stylesheet" href="boosky.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="nav">
+        <h1>Boosky</h1>
+    </div>
+    
+    <div class="container">
+        <div class="incontainer">
+                <h2>Harry Porter</h2>
+                <h3 class="hiye">Abdullah</h3>
+  <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti, fugiat magni quae doloribus iste, tempora laborum alias non quidem iure eum. Impedit reiciendis nemo natus! Laboriosam voluptatum dolores ea adipisci!</p>
+  <button class="deletebtn" onclick="deleted(event)">Delete</button>       
+</div>
+    </div>
+    <div class="popupouter-box">
+
+    </div>
+    <div class="popup-box">
+<h2>Add Book</h2>
+<form>
+<input type="text" placeholder="Book Title" id="booktitleinput">
+<input type="text" placeholder="Book Author" id="bookauthorinput">
+<textarea id="description" placeholder="Short Description"></textarea>
+<button id="addbtn">ADD</button>
+<button id="cancelbtn">CANCEL</button>
+</form>
+    </div>
+   <button class="add-btn" id="plus-button">+</button>
+</body>
+<script src="bosky.js"></script>
+</html>
